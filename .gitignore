@@ -1,1 +1,31 @@
+# Dependencies
 node_modules/
+craft/vendor/
+
+# Environment and licences
+craft/.env
+craft/.env copy
+craft/config/license.key
+
+# Craft runtime files
+craft/storage/*
+!craft/storage/.gitignore
+
+# Generated and user-uploaded files
+craft/web/cpresources/
+craft/web/imager/
+craft/web/uploads/
+craft/imager/
+craft/uploads/
+
+# Stray copy of an old .htaccess
+craft/web/live.htaccess/
+
+# Database dumps and local working copies
+*.sql
+*.sql.gz
+backups/
+
+# Editor and OS files
+.DS_Store
+.nova/
