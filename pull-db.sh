@@ -37,7 +37,7 @@ cd "$(dirname "$0")/craft"
 
 # Use MAMP's mysqldump/mysql (Homebrew's can't authenticate against MySQL 5.7)
 export PATH="$MAMP_MYSQL_BIN:$PATH"
-craft() { "$PHP_BIN" craft "$@"; }
+craft() { "$PHP_BIN" -d error_reporting='E_ALL & ~E_DEPRECATED' -d display_errors=0 craft "$@"; }
 
 echo "==> Backing up local database"
 craft db/backup --interactive=0 | grep -i 'backup file' || true
