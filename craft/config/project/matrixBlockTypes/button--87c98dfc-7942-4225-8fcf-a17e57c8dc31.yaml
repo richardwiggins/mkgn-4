@@ -1,11 +1,11 @@
-field: e92e92ec-d003-4abc-8ea4-ad8d3ff237a7 # Quick Link
+field: 234d954b-e130-4d32-a780-7a89442b0ee3 # Quick Link
 fieldLayouts:
-  09016a76-e351-4fed-ab04-025d5a604a6c:
+  e575869f-3705-46e9-9b17-585a9c4de90d:
     tabs:
       -
         elements:
           -
-            fieldUid: 8c22be26-2a7e-4a93-b2dc-67d998e1ba60 # Text
+            fieldUid: 2587635f-bb07-4c4b-b282-5f4b358e8136 # Text
             instructions: null
             label: null
             required: true
@@ -14,7 +14,7 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            fieldUid: a1a0f76a-ff67-417a-8099-a6ade9addf05 # Internal Link
+            fieldUid: 1a46f74d-8b7f-41f1-8975-4f076b153783 # Internal Link
             instructions: null
             label: null
             required: false
@@ -23,7 +23,7 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            fieldUid: 684a2583-c5ed-43e5-83fb-33e3d3a61a71 # External Link
+            fieldUid: 290f3cad-00a9-48f4-9890-08b458536822 # External Link
             instructions: null
             label: null
             required: false
@@ -34,44 +34,7 @@ fieldLayouts:
         name: Content
         sortOrder: 1
 fields:
-  8c22be26-2a7e-4a93-b2dc-67d998e1ba60: # Text
-    columnSuffix: pxtyvthi
-    contentColumnType: text
-    fieldGroup: null
-    handle: text
-    instructions: ''
-    name: Text
-    searchable: false
-    settings:
-      byteLimit: null
-      charLimit: null
-      code: ''
-      columnType: null
-      initialRows: '4'
-      multiline: ''
-      placeholder: null
-      uiMode: normal
-    translationKeyFormat: null
-    translationMethod: none
-    type: craft\fields\PlainText
-  684a2583-c5ed-43e5-83fb-33e3d3a61a71: # External Link
-    columnSuffix: cpizbvry
-    contentColumnType: string(255)
-    fieldGroup: null
-    handle: externalLink
-    instructions: ''
-    name: 'External Link'
-    searchable: false
-    settings:
-      maxLength: '255'
-      placeholder: null
-      types:
-        - url
-        - email
-    translationKeyFormat: null
-    translationMethod: none
-    type: craft\fields\Url
-  a1a0f76a-ff67-417a-8099-a6ade9addf05: # Internal Link
+  1a46f74d-8b7f-41f1-8975-4f076b153783: # Internal Link
     columnSuffix: null
     contentColumnType: string
     fieldGroup: null
@@ -96,6 +59,43 @@ fields:
     translationKeyFormat: null
     translationMethod: site
     type: craft\fields\Entries
+  290f3cad-00a9-48f4-9890-08b458536822: # External Link
+    columnSuffix: sbualnqc
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: externalLink
+    instructions: ''
+    name: 'External Link'
+    searchable: false
+    settings:
+      maxLength: '255'
+      placeholder: null
+      types:
+        - url
+        - email
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+  2587635f-bb07-4c4b-b282-5f4b358e8136: # Text
+    columnSuffix: kseoaddo
+    contentColumnType: text
+    fieldGroup: null
+    handle: text
+    instructions: ''
+    name: Text
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
 handle: button
 name: Button
 sortOrder: 1

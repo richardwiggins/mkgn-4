@@ -1,5 +1,5 @@
 fieldLayouts:
-  803c03c8-9646-43d8-87fb-9a42637e660e:
+  f18276e7-dc62-4eb9-9481-bf3ee23da4e2:
     tabs:
       -
         elements:
@@ -27,7 +27,7 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            fieldUid: e92e92ec-d003-4abc-8ea4-ad8d3ff237a7 # Quick Link
+            fieldUid: 234d954b-e130-4d32-a780-7a89442b0ee3 # Quick Link
             instructions: null
             label: null
             required: false
@@ -40,7 +40,7 @@ fieldLayouts:
 handle: quickLinks
 hasTitleField: false
 name: 'Quick Links'
-section: 7bf70dd8-992f-497c-b4ef-c326b0207a78 # Quick Links
+section: 2ea7b46e-55a3-47b0-942a-684eb3783e24 # Quick Links
 sortOrder: 1
 titleFormat: '{section.name|raw}'
 titleTranslationKeyFormat: null

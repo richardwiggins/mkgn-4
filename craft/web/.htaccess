@@ -1,3 +1,4 @@
+
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
@@ -6,4 +7,23 @@
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} !^/(favicon\.ico|apple-touch-icon.*\.png)$ [NC]
     RewriteRule (.+) index.php?p=$1 [QSA,L]
+    
+    Redirect /mkgn-39-december-2nd-2021 https://mkgeeknight.co.uk/events/mkgn-39
+    Redirect /sponsor https://pooleyville.notion.site/MKGN-Partner-Packages-ae92c52b37754c7a9fea09f9b1e61a90
+	Redirect /50 /events/mkgn-50
+	Redirect /51 /events/mkgn-51
+	Redirect /55 /events/mkgn-55
+	Redirect /56 /events/mkgn-56
+	Redirect /57 /events/mkgn-57
+	Redirect /58 /events/mkgn-58
+	Redirect /59 /events/mkgn-59
+	Redirect /60 /events/mkgn-60
+	Redirect /mktw https://www.eventbrite.co.uk/e/milton-keynes-tech-week-official-conference-tickets-2000961732406?discount=MKGN50
 </IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php70” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php70 .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
