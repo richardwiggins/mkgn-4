@@ -13,7 +13,18 @@
 
 {% block main %}
 
-{% set thisEventDate = entry.eventDate | date('M j Y') %}
+{% set thisEventDate = entry.eventDate | date('M j Y  H:i') | date_modify('+19 hours') %}
+{# {% set thisEventDate = originalEventDate | date_modify('+1 day') | date('M j Y  H:i') %} #}
+
+
+
+{# {% set dateFormat = 'Y-m-d h:i A' %}
+
+{{ row.bookingDate|date(dateFormat) }}
+{{ row.bookingDate|date_modify('+5 hours +45 min')|date(dateFormat) }} #}
+
+{# {{ thisEventDate }} #}
+
 {% set talks = entry.talks.all() %}
 	
 	<div class="gradient hero--mid flex flex-column justify-between">
@@ -34,12 +45,12 @@
 			<h1 class="color-white text-xl text-xxl@sm  margin-bottom-0">#{{ entry.eventNo }} {{ entry.eventDate | date('M j Y') }}</h1>
 			<h2 class="text-lg color-tertiary-lighter">{{ entry.time }}</h2>
 
-			{% if thisEventDate >= now|date('M j Y') %}
+			{# {% if thisEventDate >= now|date('M j Y') %}
 			<ul class="hero__keywords padding-bottom-md padding-bottom-0@md color-white font-secondary flex@sm flex-wrap text-sm@md text-base@lg">
 				<li class="line-height-sm">In-person event</li>
 				<li class="line-height-sm">Talks start 19:30</li>
 			</ul>
-			{% endif %}
+			{% endif %} #}
 		</div>
 
 		<div class="container max-width-xxl text-component color-white">
@@ -61,7 +72,7 @@
 		<div class="font-secondary text-lg  text-uppercase line-height-0 margin-top-0 color-tertiary-lighter">{{ entry.heading }}</div>
 		{% endif %}
 		<h2 class="text-xl text-xxl@sm margin-bottom-xxxxs">Topics, speakers & schedule</h2>
-		<div class="margin-bottom-lg">Timings are approximate</div>
+		<div class="margin-bottom-lg">Timings are approximate and subject to change.</div>
 		
 		{% if talks | length %}
 		{% for entry in talks %}
@@ -75,22 +86,22 @@
 			<div class="grid gap-lg@sm margin-bottom-lg" id="{% for entry in speakeritem %}{{ entry.firstName }}{% endfor %}">
 
 				<div class="col-12 col-1@xl margin-bottom-xs margin-bottom-0@md order-1">
-					<div class="speaker__time  font-bold color-secondary text-md@sm font-secondary">{{ entry.talkTime }}</div>
+					<div class="speaker__time font-bold color-secondary line-height-xs">{{ entry.talkTime }}</div>
 				</div>
 				<div class="col-8@sm col-7@xl order-3 order-2@sm">
 					{% for entry in speakeritem %}
 						<h2 class="color-contrast-high font-bold text-md margin-bottom-xxxxs">{{ entry.title }}</h2>
 					{% endfor %}
-					<h3 class="color-accent margin-bottom-xs text-md@lg text-lg@xl">{{ entry.heading }}</h3>
+					<h3 class="color-accent margin-bottom-xs text-md@lg">{{ entry.heading }}</h3>
 					
-					{% if entry.speakerAudio %}
+					{# {% if entry.speakerAudio %}
 					<a href="{{ entry.speakerAudio }}" class="font-bold margin-bottom-sm text-md block" target="_blank">Listen back on SoundCloud</a>
-					{% endif %}
+					{% endif %} #}
 					
 					<span class="text-component">
 						{{ entry.body }}
 					{% for entry in speakeritem %}
-						<h4>About {{ entry.firstName }}</h4>
+						<h4 class="text-base color-secondary">About {{ entry.firstName }}</h4>
 
 						{{ entry.bio }}
 					{% endfor %}
@@ -147,13 +158,13 @@
 	</div>
 	{% endif %}
 
-	{% if entry.eventDate > now %}
+	{% if thisEventDate > now %}
 		{% include '_includes/tickets' %}
 	{% endif %}
 
-	{% if entry.eventDate > now %}
-		{% include '_includes/partners' %}
-	{% endif %}
+	
+	{% include '_includes/partners' %}
+	{# {% endif %} #}
 
 	<div class="gradient">
 

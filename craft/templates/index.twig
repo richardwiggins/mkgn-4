@@ -57,17 +57,17 @@
 		<div id="animated-cards">
 			<div class="anim-cards js-anim-cards">
 				<ul class="anim-cards__list">
-					<li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
+					{# <li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
 						All Flows Festival, May 14-16 2025
-					</li>
+					</li> #}
 				{% for entry in events %}
 					<li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
 						#{{ entry.eventNo }} {{ entry.eventDate | date('F j Y') }}
 					</li>
 				{% endfor %}
-					<li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
+					{# <li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
 						All Flows Festival, May 22, 23 & 24 2024
-					</li>
+					</li> #}
 				{% for entry in events %}
 					<li class="anim-cards__item text-component font-secondary color-accent text-md text-gradient">
 						#{{ entry.eventNo }} {{ entry.eventDate | date('F j Y') }}
